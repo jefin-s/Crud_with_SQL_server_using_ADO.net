@@ -1,0 +1,6 @@
+@ADO.NET_demo1_HostAddress = http://localhost:5229
+
+GET {{ADO.NET_demo1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
